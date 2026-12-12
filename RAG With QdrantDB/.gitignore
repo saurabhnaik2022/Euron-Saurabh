@@ -1,0 +1,28 @@
+# Virtual environment
+sentinelqdrantenv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Keep the example environment file
+!.env.example
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+qdrant_database.ipynb
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+qdrant-client 
+supabase 
+python-dotenv 
+pandas
